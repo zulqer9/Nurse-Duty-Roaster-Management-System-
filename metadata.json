@@ -1,0 +1,6 @@
+{
+  "name": "Duty Roster Management System",
+  "description": "Rule-driven Monthly Duty Roster Management System with automated Night Duty allocation, D/o & N/o ledgers, Master & Running rosters, Smart Shuffle, and Public Read-Only views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
